@@ -1,0 +1,13 @@
+env/
+.env
+<<<<<<< HEAD
+gpt.code-workspace
+.cache
+.ipynb_checkpoints
+.streamlit
+.vscode
+=======
+gpt.code-workspace
+>>>>>>> 223b63e (nomad coder challenge 3)
+.streamlit/secrets.toml
+.streamlit/secrets.toml
